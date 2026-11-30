@@ -1,63 +1,31 @@
-<img width="699" height="207" alt="image" src="https://github.com/user-attachments/assets/8c66dacf-8b68-44bb-8b38-03a93b050acc" />
-
-
-
-
-
-
-
-
-Nivell 1
-
-<img width="787" height="884" alt="image" src="https://github.com/user-attachments/assets/ef118694-47f2-443f-b65e-021af934df7b" />
-<img width="583" height="279" alt="image" src="https://github.com/user-attachments/assets/c651fe55-b4f0-48c0-8a04-ea58001d4e5f" />
-<img width="707" height="247" alt="image" src="https://github.com/user-attachments/assets/84218bf0-50ed-40b5-a804-81d79cc916eb" />
-
-
-
-
-
-
-
-Nivell 2
-
-<img width="846" height="212" alt="image" src="https://github.com/user-attachments/assets/a326bfae-f6fe-4ee3-a6da-663dd6657082" />
-
-
-
-
-
-
-
-Nivel 3
-
-<img width="923" height="291" alt="image" src="https://github.com/user-attachments/assets/96531901-4562-464c-aca0-9281c38f8e26" />
-
-
-
-
-
-Nivell 4
-
-<img width="536" height="475" alt="image" src="https://github.com/user-attachments/assets/8712b841-59b8-4dce-94ed-c59baa1b7902" />
-
-
-
-
-
-
-
-
-Nivell 5
-
-<img width="631" height="347" alt="image" src="https://github.com/user-attachments/assets/d7bad0e1-c1b0-40bc-9659-4b3f64abc527" />
-
-
-
-
-
-
-
-Nivell 6
-
-<img width="995" height="490" alt="image" src="https://github.com/user-attachments/assets/b889d18f-df94-4f65-9c36-6f9fed8b74eb" />
+______________________________________________________________________________________________________________
+Sala 1
+______________________________________________________________________________________________________________
+<img width="925" height="171" alt="Captura de pantalla de 2026-11-30 10-56-21" src="https://github.com/user-attachments/assets/2f183c02-b6c5-4c3d-9792-46927dffc8bd" />
+______________________________________________________________________________________________________________
+Sala 2
+______________________________________________________________________________________________________________
+<img width="833" height="229" alt="image" src="https://github.com/user-attachments/assets/6d074c1d-9f6b-4f3d-87c3-f0e0cbac8256" />
+______________________________________________________________________________________________________________
+Sala 3
+______________________________________________________________________________________________________________
+<img width="964" height="656" alt="image" src="https://github.com/user-attachments/assets/cba4e028-cbe5-4a3e-b244-5403700600be" />
+______________________________________________________________________________________________________________
+Sala 4
+______________________________________________________________________________________________________________
+<img width="964" height="487" alt="image" src="https://github.com/user-attachments/assets/4d46d145-0eda-4e91-8d48-7ace4b1f8940" />
+______________________________________________________________________________________________________________
+Sala 5
+______________________________________________________________________________________________________________
+<img width="643" height="102" alt="image" src="https://github.com/user-attachments/assets/3ce74d6f-325f-42e9-86a4-2ffe830f4250" />
+<img width="461" height="254" alt="image" src="https://github.com/user-attachments/assets/9433e9da-1b57-4125-a2e8-7a3fea6a2730" />
+<img width="496" height="179" alt="image" src="https://github.com/user-attachments/assets/6f395bf0-698f-4e28-9040-4e930d0de497" />
+______________________________________________________________________________________________________________
+Sala 6
+______________________________________________________________________________________________________________
+<img width="533" height="52" alt="image" src="https://github.com/user-attachments/assets/a6dc0c9e-7a98-4b45-8815-c1532d0fcdeb" />
+<img width="707" height="511" alt="image" src="https://github.com/user-attachments/assets/0174a68e-88c8-4a23-97d0-1defbf2a907d" />
+______________________________________________________________________________________________________________
+Sala 7
+______________________________________________________________________________________________________________
+<img width="705" height="201" alt="image" src="https://github.com/user-attachments/assets/65cd75ef-7fb4-4057-912f-19f92a47b463" />
