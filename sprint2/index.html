@@ -265,7 +265,21 @@ Captura 1
 <img width="755" height="183" alt="image" src="https://github.com/user-attachments/assets/0b497518-ff70-45ea-aca6-c36f89d1acc0" />
 
 PREGUNTA 3
+Un bloc (o clúster en Windows) és l'agrupació d'un o més sectors contigus que forma la unitat mínima d'assignació d'espai d'un sistema de fitxers. A diferència del sector (que és físic i fix), el bloc és lògic i la seva mida la triem nosaltres en el moment de formatar la partició.
 
+PREGUNTA 4
+
+La partició ext4 (/dev/sdb1) té una mida de bloc de 2048 bytes (2 KiB) i hi caben 4 sectors de 512 bytes ($2048 / 512 = 4$). (Si es va formatar sense l'opció -b 2048, el bloc serà de 4096 bytes i hi cabran 8 sectors).
+
+Captura 2
+
+<img width="752" height="101" alt="image" src="https://github.com/user-attachments/assets/2ddc2cfd-89dc-416d-b4f9-2dac564f46ad" />
+
+PREGUNTA 5
+
+A la partició ext4 amb blocs de 2048 bytes, un fitxer de 3000 bytes ocupa 2 blocs (4096 bytes en total) i queden 1096 bytes buits. En una partició amb clústers de 64 KiB (65.536 bytes), ocupa 1 sol clúster, queden 62.536 bytes buits i cada clúster conté 128 sectors de 512 bytes ($65.536 / 512 = 128$).
+
+Captura 3
     
 
 
