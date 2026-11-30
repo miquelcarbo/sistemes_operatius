@@ -1,31 +1,40 @@
-______________________________________________________________________________________________________________
-Sala 1
-______________________________________________________________________________________________________________
-<img width="925" height="171" alt="Captura de pantalla de 2026-11-30 10-56-21" src="https://github.com/user-attachments/assets/2f183c02-b6c5-4c3d-9792-46927dffc8bd" />
-______________________________________________________________________________________________________________
-Sala 2
-______________________________________________________________________________________________________________
-<img width="833" height="229" alt="image" src="https://github.com/user-attachments/assets/6d074c1d-9f6b-4f3d-87c3-f0e0cbac8256" />
-______________________________________________________________________________________________________________
-Sala 3
-______________________________________________________________________________________________________________
-<img width="964" height="656" alt="image" src="https://github.com/user-attachments/assets/cba4e028-cbe5-4a3e-b244-5403700600be" />
-______________________________________________________________________________________________________________
-Sala 4
-______________________________________________________________________________________________________________
-<img width="964" height="487" alt="image" src="https://github.com/user-attachments/assets/4d46d145-0eda-4e91-8d48-7ace4b1f8940" />
-______________________________________________________________________________________________________________
-Sala 5
-______________________________________________________________________________________________________________
-<img width="643" height="102" alt="image" src="https://github.com/user-attachments/assets/3ce74d6f-325f-42e9-86a4-2ffe830f4250" />
-<img width="461" height="254" alt="image" src="https://github.com/user-attachments/assets/9433e9da-1b57-4125-a2e8-7a3fea6a2730" />
-<img width="496" height="179" alt="image" src="https://github.com/user-attachments/assets/6f395bf0-698f-4e28-9040-4e930d0de497" />
-______________________________________________________________________________________________________________
-Sala 6
-______________________________________________________________________________________________________________
-<img width="533" height="52" alt="image" src="https://github.com/user-attachments/assets/a6dc0c9e-7a98-4b45-8815-c1532d0fcdeb" />
-<img width="707" height="511" alt="image" src="https://github.com/user-attachments/assets/0174a68e-88c8-4a23-97d0-1defbf2a907d" />
-______________________________________________________________________________________________________________
-Sala 7
-______________________________________________________________________________________________________________
-<img width="705" height="201" alt="image" src="https://github.com/user-attachments/assets/65cd75ef-7fb4-4057-912f-19f92a47b463" />
+PREGUNTA 1
+
+PREGUNTA 2
+
+Captura 1
+
+<img width="755" height="183" alt="image" src="https://github.com/user-attachments/assets/0b497518-ff70-45ea-aca6-c36f89d1acc0" />
+
+PREGUNTA 3
+
+PREGUNTA 4
+
+Captura 2
+
+<img width="752" height="101" alt="image" src="https://github.com/user-attachments/assets/2ddc2cfd-89dc-416d-b4f9-2dac564f46ad" />
+
+PREGUNTA 5
+
+Captura 3
+
+<img width="758" height="258" alt="image" src="https://github.com/user-attachments/assets/931eb77a-b778-4e06-9333-6f7f2dc48e02" />
+
+Captura 4
+
+<img width="962" height="247" alt="image" src="https://github.com/user-attachments/assets/0b687578-eba8-472c-9c65-7e7553029289" />
+
+Captura 5
+
+<img width="717" height="120" alt="image" src="https://github.com/user-attachments/assets/f49e943c-8b97-4bd5-9cc0-38c0846dc426" />
+
+Captura 6
+
+<img width="530" height="145" alt="image" src="https://github.com/user-attachments/assets/75d60d6f-0ef2-4026-97d1-0f18833284c8" />
+<img width="838" height="168" alt="image" src="https://github.com/user-attachments/assets/fd18deb6-3c7c-4551-8873-22200b3a96f5" />
+
+Captura 7
+
+<img width="896" height="364" alt="image" src="https://github.com/user-attachments/assets/b0fa3fe0-e264-479b-a024-6fb2c06f2334" />
+
+PREGUNTA 6 
