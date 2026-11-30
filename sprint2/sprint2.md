@@ -1,52 +1,43 @@
-PREGUNTA 1
-
-Un sector és la unitat física d'emmagatzematge més petita en què es divideix un disc dur, i la seva mida ve decidida de fàbrica pel fabricant del maquinari (normalment 512 o 4096 bytes), no per nosaltres en formatar.
-
-PREGUNTA 2
-
-El disc /dev/sdb té una mida de 512 bytes tant per al sector lògic (LOG-SEC) com per al físic (PHY-SEC). Es mostren dos valors per compatibilitat: el físic indica la mida real amb què el maquinari escriu les dades, mentre que el lògic és la mida que el disc simula cap al sistema operatiu perquè els programes o sistemes antics el puguin llegir sense problemes.   ￼
-
 Captura 1
 
-<img width="755" height="183" alt="image" src="https://github.com/user-attachments/assets/0b497518-ff70-45ea-aca6-c36f89d1acc0" />
-
-PREGUNTA 3
-
-Un bloc (o clúster en Windows) és l'agrupació d'un o més sectors contigus que forma la unitat mínima d'assignació d'espai d'un sistema de fitxers. A diferència del sector (que és físic i fix), el bloc és lògic i la seva mida la triem nosaltres en el moment de formatar la partició.
-
-PREGUNTA 4
-
-La partició ext4 (/dev/sdb1) té una mida de bloc de 2048 bytes (2 KiB) i hi caben 4 sectors de 512 bytes ($2048 / 512 = 4$). (Si es va formatar sense l'opció -b 2048, el bloc serà de 4096 bytes i hi cabran 8 sectors).
+<img width="942" height="239" alt="image" src="https://github.com/user-attachments/assets/a1b7450a-ab14-472c-9144-3eb0bc5e9374" />
 
 Captura 2
 
-<img width="752" height="101" alt="image" src="https://github.com/user-attachments/assets/2ddc2cfd-89dc-416d-b4f9-2dac564f46ad" />
-
-PREGUNTA 5
-
-A la partició ext4 amb blocs de 2048 bytes, un fitxer de 3000 bytes ocupa 2 blocs (4096 bytes en total) i queden 1096 bytes buits. En una partició amb clústers de 64 KiB (65.536 bytes), ocupa 1 sol clúster, queden 62.536 bytes buits i cada clúster conté 128 sectors de 512 bytes ($65.536 / 512 = 128$).
+<img width="563" height="80" alt="image" src="https://github.com/user-attachments/assets/0da88727-cfd8-4879-b25d-fb5eb4c859d8" />
 
 Captura 3
 
-<img width="758" height="258" alt="image" src="https://github.com/user-attachments/assets/931eb77a-b778-4e06-9333-6f7f2dc48e02" />
+<img width="958" height="343" alt="image" src="https://github.com/user-attachments/assets/c01627d3-f7fa-4b3d-859f-f63fe09fc01a" />
 
 Captura 4
 
-<img width="962" height="247" alt="image" src="https://github.com/user-attachments/assets/0b687578-eba8-472c-9c65-7e7553029289" />
+<img width="737" height="84" alt="image" src="https://github.com/user-attachments/assets/e26676de-b362-4a4b-8a9a-dc8bbb71d17a" />
 
 Captura 5
 
-<img width="717" height="120" alt="image" src="https://github.com/user-attachments/assets/f49e943c-8b97-4bd5-9cc0-38c0846dc426" />
+<img width="968" height="198" alt="image" src="https://github.com/user-attachments/assets/ec83326f-794c-44b2-97fe-da6b0f7ea074" />
 
-Captura 6
 
-<img width="530" height="145" alt="image" src="https://github.com/user-attachments/assets/75d60d6f-0ef2-4026-97d1-0f18833284c8" />
-<img width="838" height="168" alt="image" src="https://github.com/user-attachments/assets/fd18deb6-3c7c-4551-8873-22200b3a96f5" />
+Preguntes
 
-Captura 7
+1. Després del nivell 3, el disc semblava buit. On eren realment els vostres fitxers?
+Continuaven gravats dins dels blocs de dades del disc (disc.img). El formateig d'alt nivell només havia esborrat i creat de nou l'índex del sistema de fitxers, però no havia sobreescrit el contingut real.
 
-<img width="896" height="364" alt="image" src="https://github.com/user-attachments/assets/b0fa3fe0-e264-479b-a024-6fb2c06f2334" />
+2. Per què els fitxers recuperats tenen noms diferents dels originals?
+Perquè els noms originals es desaven a l'índex del sistema de fitxers que es va esborrar en formatar. Com que photorec llegeix el disc bloc a bloc sense índex, els assigna un nom automàtic basat en el número de sector on els troba.
 
-PREGUNTA 6 
+3. Com podeu demostrar que la foto recuperada és exactament la mateixa que l'original?
+Calculant-ne l'empremta digital (el hash SHA-256) amb l'ordre sha256sum i comprovant que el codi resultant és idèntic al del fitxer original (originals.sha), cosa que garanteix que són iguals byte a byte.
 
-Sí, els resultats coincideixen exactament amb els càlculs (du -h mostra 4.0K a ext4 i 64K a NTFS). A radiologia prefereixen clústers de 64 KiB malgrat desaprofitar espai amb arxius petits perquè la immensa majoria dels seus fitxers són imatges DICOM molt pesades (de 10 MB a 250 MB), i fer servir clústers grans redueix la fragmentació i augmenta molt la velocitat de lectura i escriptura.
+4. Per què photorec ha trobat la foto i el PDF, però no notes.txt? Com l'heu trobat igualment?
+Perquè photorec identifica els fitxers buscant les seves capçaleres (com %PDF o els primers bytes d'un JPG), i un fitxer de text pla no té cap capçalera especial. L'hem trobat llegint directament tot el text llegible de dins del disc amb strings i filtrant la paraula clau amb grep.
+
+5. Quin nivell de formateig heu fet al nivell 3 i quin al nivell 5?
+
+Nivell 3: Formateig d'alt nivell (crea un sistema de fitxers ext4 nou reescrivint només l'índex, sense buidar les dades).
+
+Nivell 5: Formateig de baix nivell (sobreescriu tota la superfície del disc amb zeros mitjançant dd, destruint definitivament les dades).
+
+6. Voleu vendre un USB on teníeu fotos personals. Quin formateig faríeu abans de vendre'l i per què?
+Faria un formateig de baix nivell (omplint tot l'USB de zeros amb dd o amb un esborrat segur). Si només fes un formateig ràpid d'alt nivell, el comprador podria recuperar totes les fotos personals fent servir un programa com photorec.
